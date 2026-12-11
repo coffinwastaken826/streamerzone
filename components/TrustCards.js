@@ -23,14 +23,13 @@ export default function TrustCards() {
               strokeLinejoin="round"
               aria-hidden="true"
             >
-              <path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6l7-3z" />
-              <path d="M9 12l2 2 4-4" />
+              <path d="M13 2L4.5 13.5H11L9.5 22 19 10h-6.5L13 2z" />
             </svg>
           </div>
-          <h3>7-Day Money-Back Guarantee</h3>
+          <h3>Instant Activation</h3>
           <p>
-            Join with total confidence. If StreamerZone is not right for you, message us within 7
-            days and we will refund your plan — no fuss, no forms.
+            No waiting around. Claim your plan on WhatsApp and your login is sent within
+            minutes, ready to watch tonight.
           </p>
         </article>
         <article className="card tilt reveal">

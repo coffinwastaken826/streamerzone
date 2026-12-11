@@ -31,7 +31,7 @@ export default function Page() {
             <li>We do not send marketing messages unless you have asked us to.</li>
           </ul>
           <h2>How We Use Your Information</h2>
-          <p>We use your details only to activate and support your subscription, process refunds under our money-back guarantee, and reply to your messages. Payment details are handled by the payment provider you choose; we do not store card numbers.</p>
+          <p>We use your details only to activate and support your subscription and reply to your messages. Payment details are handled by the payment provider you choose; we do not store card numbers.</p>
           <h2>Cookies</h2>
           <p>This website is a simple static site. It does not set advertising or tracking cookies. Your browser may store basic preferences locally, which you can clear at any time.</p>
           <h2>Keeping Your Data</h2>

@@ -6,7 +6,7 @@ import JsonLd from '../../components/JsonLd';
 
 export const metadata = pageMetadata({
   title: "Pricing & Plans | StreamerZone Firestick Subscription",
-  description: "StreamerZone plans from £20: 1, 3, 6 and 12 months, everything included. Free trial and 7-day money-back guarantee on every plan.",
+  description: "StreamerZone plans from £20: 1, 3, 6 and 12 months, everything included, with a free trial and instant WhatsApp activation.",
   path: '/pricing',
 });
 
@@ -63,32 +63,11 @@ const jsonLd = [
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "Do all plans include everything?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes. Every StreamerZone plan — from 1 month to 12 months — includes all 25,000+ live channels, the full 60,000+ film and series library, live sport, EPG and catch-up TV. Longer plans simply cost less per month."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Can I try before I buy?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Absolutely. Claim a free trial on WhatsApp and test StreamerZone on your own device first. No card details are needed for the trial."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "What if it is not for me?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Every paid plan comes with a 7-day money-back guarantee. Message us within 7 days of purchase and we will refund your plan in full."
-        }
-      }
-    ]
+    "mainEntity": pricingFaqs.map((item) => ({
+      "@type": "Question",
+      "name": item.q,
+      "acceptedAnswer": { "@type": "Answer", "text": item.a },
+    })),
   }
 ];
 
@@ -109,7 +88,7 @@ export default function Page() {
       <section className="section">
         <div className="wrap">
           <PricingCards />
-          <p className="pricing-note">Every plan is covered by our <a href="/refund">7-day money-back guarantee</a>. Prefer to test first? <a href="https://wa.me/447877815180?text=Hi%20StreamerZone%2C%20I%27d%20like%20to%20claim%20my%20free%20trial%20please." target="_blank" rel="noopener">Claim a free trial</a>.</p>
+          <p className="pricing-note">Prefer to test first? <a href="https://wa.me/447877815180?text=Hi%20StreamerZone%2C%20I%27d%20like%20to%20claim%20my%20free%20trial%20please." target="_blank" rel="noopener">Claim a free trial</a> and try everything on your own device before you choose a plan.</p>
         </div>
       </section>
       <section className="section alt">
@@ -125,7 +104,7 @@ export default function Page() {
             <article className="card tilt reveal"><div className="icon"><svg viewBox="0 0 24 24" fill="none" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M7 15h4M7 18h7"/></svg></div><h3>EPG &amp; Catch-Up</h3><p>A full programme guide and catch-up TV, so your evening plans itself around kick-off.</p></article>
             <article className="card tilt reveal"><div className="icon"><svg viewBox="0 0 24 24" fill="none" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div><h3>Every Device</h3><p>Firestick, Smart TV, Android, iOS, Windows and Mac — one login, all your screens.</p></article>
             <article className="card tilt reveal"><div className="icon"><svg viewBox="0 0 24 24" fill="none" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M13 2L4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg></div><h3>Instant Activation</h3><p>Your login arrives on WhatsApp within minutes of payment. Watching tonight, not next week.</p></article>
-            <article className="card tilt reveal"><div className="icon"><svg viewBox="0 0 24 24" fill="none" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Money-Back Promise</h3><p>Change your mind in the first 7 days and we refund your plan. That is the deal.</p></article>
+            <article className="card tilt reveal"><div className="icon"><svg viewBox="0 0 24 24" fill="none" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 13a8 8 0 0 1 16 0"/><rect x="2" y="13" width="4" height="7" rx="2"/><rect x="18" y="13" width="4" height="7" rx="2"/><path d="M20 20a4 4 0 0 1-4 2h-2"/></svg></div><h3>UK Support, 7 Days a Week</h3><p>Real help from real people on WhatsApp, every day — setup help, app help, anything at all.</p></article>
           </div>
         </div>
       </section>

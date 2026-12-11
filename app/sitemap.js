@@ -11,7 +11,6 @@ const routes = [
   ['/blog', 0.8],
   ['/about', 0.6],
   ['/contact', 0.6],
-  ['/refund', 0.5],
   ['/terms', 0.4],
   ['/privacy', 0.4],
   ['/blog/best-firestick-apps-for-iptv', 0.7],

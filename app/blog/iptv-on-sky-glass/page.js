@@ -57,7 +57,7 @@ export default function Page() {
       <li><b>More sport, less money:</b> football, F1 and PPV events included in one plan instead of stacked add-ons.</li>
       <li><b>A real film library:</b> 60,000+ films and box sets on demand, refreshed weekly.</li>
       <li><b>International channels:</b> content from 100+ countries that Sky's line-up simply does not carry.</li>
-      <li><b>No contract:</b> pay for the plan length you choose, with a 7-day money-back guarantee.</li>
+      <li><b>No contract:</b> pay for the plan length you choose — no minimum term and no automatic renewal.</li>
       </ul>
       <h2>What About the Rest of the House?</h2>
       <p>Your StreamerZone login also works on phones, tablets, Smart TVs and computers, so the Glass in the living room is just the start. Kids can watch cartoons on a tablet while the match plays in 4K downstairs.</p>

@@ -64,9 +64,9 @@ export default function Page() {
       <ul>
       <li><b>"From" pricing</b> that quietly doubles at checkout for sport or 4K.</li>
       <li><b>Channel counts</b> padded with thousands of channels nobody watches.</li>
-      <li><b>No trial and no refund policy</b> — a seller who will not let you test is telling you something.</li>
+      <li><b>No free trial</b> — a seller who will not let you test is telling you something.</li>
       </ul>
-      <p>StreamerZone keeps it simple: every plan includes everything, every plan starts with a free trial if you want one, and every plan is covered by a <a href="/refund">7-day money-back guarantee</a>.</p>
+      <p>StreamerZone keeps it simple: every plan includes everything, and every plan starts with a free trial if you want one — test it on your own device before you pay.</p>
       <div className="callout"><p><b>Ready to compare properly?</b> See the full <a href="/pricing">StreamerZone plans and prices</a> — what you see is what you pay.</p></div>
       <h2>The Bottom Line</h2>
       <p>Pick the longest plan you are comfortable with, because the per-month saving is where the real value lives. And if you are still unsure, the free trial costs nothing but five minutes of setup.</p>

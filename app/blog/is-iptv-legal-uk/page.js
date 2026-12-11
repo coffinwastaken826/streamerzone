@@ -56,11 +56,11 @@ export default function Page() {
       <ul>
       <li>Using a Firestick and streaming apps is legal. Millions of UK households do it daily.</li>
       <li>The risk sits with services that redistribute content they have no rights to — which is why choosing a provider carefully matters.</li>
-      <li>Be wary of anyone promising "everything for £2 a month forever" with no trial, no support and no refund policy. Corners cut on price usually mean corners cut everywhere.</li>
+      <li>Be wary of anyone promising "everything for £2 a month forever" with no trial and no support. Corners cut on price usually mean corners cut everywhere.</li>
       </ul>
       <h2>How to Choose Sensibly</h2>
-      <p>Look for the signs of a service run like a real business: a free trial so you can test before paying, clear pricing, a money-back guarantee, and support that answers when you message. Those things do not just protect your wallet — they tell you the provider expects to still be around next month.</p>
-      <div className="callout"><p><b>StreamerZone keeps it straightforward:</b> a <a href="/free-trial">free trial</a> before you pay, honest <a href="/pricing">pricing</a>, and a <a href="/refund">7-day money-back guarantee</a> on every plan.</p></div>
+      <p>Look for the signs of a service run like a real business: a free trial so you can test before paying, clear pricing, and support that answers when you message. Those things do not just protect your wallet — they tell you the provider expects to still be around next month.</p>
+      <div className="callout"><p><b>StreamerZone keeps it straightforward:</b> a <a href="/free-trial">free trial</a> before you pay, and honest <a href="/pricing">pricing</a> with everything included on every plan.</p></div>
       <h2>The Bottom Line</h2>
       <p>IPTV is legal technology; unlicensed redistribution is the issue. As a viewer, your job is simply to choose a provider that behaves like a proper business — transparent prices, real support, and a trial that lets the quality speak for itself.</p>
 

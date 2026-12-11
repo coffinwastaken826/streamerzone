@@ -17,7 +17,7 @@ Vercel and can also be zipped for Hostinger.
 
 ## Where things live
 
-- `app/` — one folder per route (21 routes, clean URLs, no `.html`)
+- `app/` — one folder per route (20 routes, clean URLs, no `.html`)
 - `components/` — Header, Footer, PricingCards, PosterRow (with details
   modal), EventCards, FaqAccordion, TrustCards, StatsBand, FloatingWhatsApp
 - `lib/site.js` — brand constants: WhatsApp number, prefilled messages,

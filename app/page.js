@@ -18,7 +18,7 @@ import FaqAccordion from '../components/FaqAccordion';
 export const metadata = pageMetadata({
   title: 'StreamerZone | Firestick Subscription UK in 4K & 8K',
   description:
-    'StreamerZone: 25,000+ live channels, 60,000+ films & series in 4K on Firestick. Free trial, 7-day money-back guarantee, setup in minutes.',
+    'StreamerZone: 25,000+ live channels, 60,000+ films & series in 4K on Firestick. Free trial, instant activation, setup in minutes.',
   path: '/',
 });
 
@@ -137,8 +137,8 @@ export default function HomePage() {
                 premieres and binge-worthy box sets, all in one place.
               </p>
               <p className="hero-trust">
-                <span className="stars">★★★★★</span> 5.0 out of 5 · Free trial · 7-day money-back
-                guarantee · Set up in 5 minutes
+                <span className="stars">★★★★★</span> 5.0 out of 5 · Free trial · Instant
+                activation · Set up in 5 minutes
               </p>
             </div>
             <div className="hero-media">
@@ -324,8 +324,7 @@ export default function HomePage() {
             <a href={trialLink} target="_blank" rel="noopener">
               Start with a free trial
             </a>{' '}
-            — and every paid plan is covered by our{' '}
-            <Link href="/refund">7-day money-back guarantee</Link>.
+            — test everything on your own device before you pay a penny.
           </p>
         </div>
       </section>

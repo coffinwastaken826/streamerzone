@@ -1,11 +1,11 @@
 # StreamerZone
 
-> StreamerZone is a UK Firestick subscription service: 25,000+ live channels and 60,000+ films & series in HD, 4K and 8K, with a full EPG guide, catch-up TV and PPV events. Free trial available; every plan carries a 7-day money-back guarantee.
+> StreamerZone is a UK Firestick subscription service: 25,000+ live channels and 60,000+ films & series in HD, 4K and 8K, with a full EPG guide, catch-up TV and PPV events. Free trial available on WhatsApp, no card needed.
 
 ## Key facts
 - Plans: £20 (1 month), £30 (3 months), £45 (6 months), £65 (12 months) — everything included on every plan
 - Free trial: claim on WhatsApp, no card needed
-- Money-back guarantee: full refund within 7 days of purchase
+- Activation: instant, login sent on WhatsApp within minutes
 - Devices: Firestick, Fire TV, Samsung/LG/Android Smart TVs, Android, iOS, Windows, Mac
 - Player apps: Smarters Pro, TiviMate, XCIPTV, IBO Player
 - Setup: about 5 minutes; login sent on WhatsApp
@@ -22,4 +22,3 @@
 - [Blog](https://streamerzoneuk.vercel.app/blog): Firestick guides and tips
 - [About](https://streamerzoneuk.vercel.app/about): who StreamerZone is
 - [Contact](https://streamerzoneuk.vercel.app/contact): WhatsApp support
-- [Refund Policy](https://streamerzoneuk.vercel.app/refund): 7-day money-back guarantee

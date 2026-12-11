@@ -63,9 +63,6 @@ export default function Footer() {
               <li>
                 <Link href="/about">About StreamerZone</Link>
               </li>
-              <li>
-                <Link href="/refund">Money-Back Guarantee</Link>
-              </li>
             </ul>
           </div>
           <div>
@@ -76,9 +73,6 @@ export default function Footer() {
               </li>
               <li>
                 <Link href="/privacy">Privacy Policy</Link>
-              </li>
-              <li>
-                <Link href="/refund">Refund Policy</Link>
               </li>
             </ul>
           </div>
