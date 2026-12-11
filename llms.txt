@@ -15,6 +15,7 @@
 - [Home](https://streamerzone.vercel.app/): overview, stats, pricing, FAQs
 - [Pricing](https://streamerzone.vercel.app/pricing.html): plans and what is included
 - [Channels](https://streamerzone.vercel.app/channels.html): channel categories and live sport
+- [Live Sport](https://streamerzone.vercel.app/sports.html): upcoming matches, events and premieres
 - [Free Trial](https://streamerzone.vercel.app/free-trial.html): how the free trial works
 - [Setup Guide](https://streamerzone.vercel.app/setup.html): 5-minute setup steps by device
 - [FAQs](https://streamerzone.vercel.app/faq.html): common questions answered
