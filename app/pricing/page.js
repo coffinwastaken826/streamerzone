@@ -32,7 +32,7 @@ const jsonLd = [
         "price": "20",
         "priceCurrency": "GBP",
         "availability": "https://schema.org/InStock",
-        "url": "https://streamerzone.vercel.app/pricing"
+        "url": "https://streamerzoneuk.vercel.app/pricing"
       },
       {
         "@type": "Offer",
@@ -40,7 +40,7 @@ const jsonLd = [
         "price": "30",
         "priceCurrency": "GBP",
         "availability": "https://schema.org/InStock",
-        "url": "https://streamerzone.vercel.app/pricing"
+        "url": "https://streamerzoneuk.vercel.app/pricing"
       },
       {
         "@type": "Offer",
@@ -48,7 +48,7 @@ const jsonLd = [
         "price": "45",
         "priceCurrency": "GBP",
         "availability": "https://schema.org/InStock",
-        "url": "https://streamerzone.vercel.app/pricing"
+        "url": "https://streamerzoneuk.vercel.app/pricing"
       },
       {
         "@type": "Offer",
@@ -56,7 +56,7 @@ const jsonLd = [
         "price": "65",
         "priceCurrency": "GBP",
         "availability": "https://schema.org/InStock",
-        "url": "https://streamerzone.vercel.app/pricing"
+        "url": "https://streamerzoneuk.vercel.app/pricing"
       }
     ]
   },

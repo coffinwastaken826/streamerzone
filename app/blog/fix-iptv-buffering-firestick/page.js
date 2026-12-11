@@ -23,10 +23,10 @@ const jsonLd = [
       "name": "StreamerZone",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://streamerzone.vercel.app/assets/logo.png"
+        "url": "https://streamerzoneuk.vercel.app/assets/logo.png"
       }
     },
-    "mainEntityOfPage": "https://streamerzone.vercel.app/blog/fix-iptv-buffering-firestick"
+    "mainEntityOfPage": "https://streamerzoneuk.vercel.app/blog/fix-iptv-buffering-firestick"
   }
 ];
 

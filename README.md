@@ -28,5 +28,5 @@ Vercel and can also be zipped for Hostinger.
   those to reskin the whole site
 - `public/` — images, favicons, `llms.txt`
 
-Canonicals point at https://streamerzone.vercel.app until a custom
+Canonicals point at https://streamerzoneuk.vercel.app until a custom
 domain is attached.

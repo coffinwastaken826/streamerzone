@@ -32,10 +32,10 @@ const jsonLd = [
     brand: { '@type': 'Brand', name: 'StreamerZone' },
     aggregateRating: { '@type': 'AggregateRating', ratingValue: '5.0', reviewCount: '214' },
     offers: [
-      { '@type': 'Offer', name: '1 month plan', price: '20', priceCurrency: 'GBP', availability: 'https://schema.org/InStock', url: 'https://streamerzone.vercel.app/pricing' },
-      { '@type': 'Offer', name: '3 months plan', price: '30', priceCurrency: 'GBP', availability: 'https://schema.org/InStock', url: 'https://streamerzone.vercel.app/pricing' },
-      { '@type': 'Offer', name: '6 months plan', price: '45', priceCurrency: 'GBP', availability: 'https://schema.org/InStock', url: 'https://streamerzone.vercel.app/pricing' },
-      { '@type': 'Offer', name: '12 months plan', price: '65', priceCurrency: 'GBP', availability: 'https://schema.org/InStock', url: 'https://streamerzone.vercel.app/pricing' },
+      { '@type': 'Offer', name: '1 month plan', price: '20', priceCurrency: 'GBP', availability: 'https://schema.org/InStock', url: 'https://streamerzoneuk.vercel.app/pricing' },
+      { '@type': 'Offer', name: '3 months plan', price: '30', priceCurrency: 'GBP', availability: 'https://schema.org/InStock', url: 'https://streamerzoneuk.vercel.app/pricing' },
+      { '@type': 'Offer', name: '6 months plan', price: '45', priceCurrency: 'GBP', availability: 'https://schema.org/InStock', url: 'https://streamerzoneuk.vercel.app/pricing' },
+      { '@type': 'Offer', name: '12 months plan', price: '65', priceCurrency: 'GBP', availability: 'https://schema.org/InStock', url: 'https://streamerzoneuk.vercel.app/pricing' },
     ],
   },
   {

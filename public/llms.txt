@@ -12,14 +12,14 @@
 - Support: WhatsApp +44 7877 815180, seven days a week
 
 ## Pages
-- [Home](https://streamerzone.vercel.app/): overview, stats, pricing, FAQs
-- [Pricing](https://streamerzone.vercel.app/pricing): plans and what is included
-- [Channels](https://streamerzone.vercel.app/channels): channel categories and live sport
-- [Live Sport](https://streamerzone.vercel.app/sports): upcoming matches, events and premieres
-- [Free Trial](https://streamerzone.vercel.app/free-trial): how the free trial works
-- [Setup Guide](https://streamerzone.vercel.app/setup): 5-minute setup steps by device
-- [FAQs](https://streamerzone.vercel.app/faq): common questions answered
-- [Blog](https://streamerzone.vercel.app/blog): Firestick guides and tips
-- [About](https://streamerzone.vercel.app/about): who StreamerZone is
-- [Contact](https://streamerzone.vercel.app/contact): WhatsApp support
-- [Refund Policy](https://streamerzone.vercel.app/refund): 7-day money-back guarantee
+- [Home](https://streamerzoneuk.vercel.app/): overview, stats, pricing, FAQs
+- [Pricing](https://streamerzoneuk.vercel.app/pricing): plans and what is included
+- [Channels](https://streamerzoneuk.vercel.app/channels): channel categories and live sport
+- [Live Sport](https://streamerzoneuk.vercel.app/sports): upcoming matches, events and premieres
+- [Free Trial](https://streamerzoneuk.vercel.app/free-trial): how the free trial works
+- [Setup Guide](https://streamerzoneuk.vercel.app/setup): 5-minute setup steps by device
+- [FAQs](https://streamerzoneuk.vercel.app/faq): common questions answered
+- [Blog](https://streamerzoneuk.vercel.app/blog): Firestick guides and tips
+- [About](https://streamerzoneuk.vercel.app/about): who StreamerZone is
+- [Contact](https://streamerzoneuk.vercel.app/contact): WhatsApp support
+- [Refund Policy](https://streamerzoneuk.vercel.app/refund): 7-day money-back guarantee
