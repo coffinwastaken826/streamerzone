@@ -1,4 +1,4 @@
-import { Inter } from 'next/font/google';
+import { Fredoka, Nunito } from 'next/font/google';
 import './globals.css';
 import Header from '../components/Header';
 import Footer from '../components/Footer';
@@ -7,10 +7,17 @@ import ClientEffects from '../components/ClientEffects';
 import JsonLd from '../components/JsonLd';
 import { SITE_URL, WHATSAPP_DISPLAY } from '../lib/site';
 
-const inter = Inter({
+// Option 4 look: rounded, friendly type — Fredoka display, Nunito body.
+const fredoka = Fredoka({
   subsets: ['latin'],
-  weight: ['400', '500', '600', '700', '800'],
-  variable: '--font-inter',
+  weight: ['500', '600', '700'],
+  variable: '--font-fredoka',
+});
+
+const nunito = Nunito({
+  subsets: ['latin'],
+  weight: ['400', '600', '700', '800', '900'],
+  variable: '--font-nunito',
 });
 
 const organization = {
@@ -34,7 +41,7 @@ const organization = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en-GB" className={inter.variable}>
+    <html lang="en-GB" className={`${fredoka.variable} ${nunito.variable}`}>
       <body>
         <JsonLd data={organization} />
         <Header />
